@@ -4,7 +4,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aladin&display=swap" rel="stylesheet">
-  <title>Jurgon Modeling Test</title>
+  <title>Dimen</title>
   <style>
     body {
       z-index: 1;
@@ -87,7 +87,7 @@
   text-shadow: 2px 2px 2px black;
   color: white;
   z-index: 9998;
-  ">Jurgon Modeling Test</h1>
+  ">Dimen</h1>
 
 <h1 id="ShopKeeperName" style="
   position: fixed;
@@ -184,10 +184,10 @@ import * as CANNON from 'cannon-es';
 import { PointerLockControls } from 'three/addons/controls/PointerLockControls.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
-import {OrderedDitherPass } from 'https://cdn.jsdelivr.net/gh/samwhitford/threejs-ordered-dithering-effect@main/OrderedDitherPass.js';
+//import { OrderedDitherPass } from 'https://cdn.jsdelivr.net/gh/samwhitford/threejs-ordered-dithering-effect@main/OrderedDitherPass.js';
 import { DotScreenPass } from 'three/addons/postprocessing/DotScreenPass.js';
 
-const orderedDitherEffect = new OrderedDitherPass(8, 2);
+//const orderedDitherEffect = new OrderedDitherPass(8, 2);
 
 
 
@@ -393,9 +393,9 @@ const renderPass = new RenderPass(scene, camera);
 
 composer.addPass(renderPass);
 
-//composer.addPass(dotScreenPass);
+composer.addPass(dotScreenPass);
 
-composer.addPass(orderedDitherEffect);
+// composer.addPass(orderedDitherEffect);
 
 
 
@@ -617,7 +617,6 @@ const outlineMaterial = new THREE.MeshBasicMaterial({
     color: 0x000000,
     side: THREE.BackSide,
   });
-
 
 
 function onMouseMotion(event) {
@@ -876,68 +875,6 @@ createCube(3, 25, 0);
 //createCube(6, 20, 0);
 //createCube(6, 25, 0);
 
-// line to 3d model test 
-
-const carShape = new THREE.Shape();
-carShape.moveTo(-9, 2);
-carShape.lineTo(10,2.0); // Upper left curve Done
-carShape.lineTo(10,4.5);
-carShape.bezierCurveTo(10,4.5, 12.5,6.5, 15,4.5);
-carShape.bezierCurveTo(15,4.5, 15,2.0, 19,2.5);
-//carShape.quadraticCurveTo(10, 4.5, 12.5, 6.5)
-//carShape.lineTo(15,4.5);
-//carShape.lineTo(15,2.0);
-//carShape.lineTo(19,2.5);
-carShape.lineTo(19,6);
-carShape.lineTo(10,7.75);
-carShape.lineTo(8.75,7.75);
-carShape.lineTo(2.5,11.5);
-carShape.lineTo(-7.5,12.5);
-carShape.lineTo(-12.5,8.75);
-carShape.lineTo(-16.25,8.75);
-carShape.lineTo(-17.25,2.5);
-carShape.lineTo(-14,2.0);
-carShape.lineTo(-14,4.5);
-carShape.lineTo(-11.5,6.5);
-carShape.lineTo(-9,4.5);
-carShape.lineTo(-9,2.0);
-
-
-const extrudeCar = {
-    depth: 8,           // height of the extrusion
-    bevelEnabled: true, // add bevels
-    bevelSegments: 2,
-    steps: 2,
-    bevelSize: 1,
-    bevelThickness: 1
-};
-
-const cargeometry = new THREE.ExtrudeGeometry(carShape, extrudeCar);
-const carmesh = new THREE.Mesh(cargeometry, new THREE.MeshStandardMaterial({ color: 0x00ff00 }));
-scene.add(carmesh);
-/*
-const heartShape = new THREE.Shape();
-heartShape.moveTo(25, 70);
-heartShape.bezierCurveTo(25, 70, 15, 95, 0, 95); // Upper left curve Done
-heartShape.bezierCurveTo(-30, 95, -30, 60, -30, 65); // Left line bend/side of heart Done
-heartShape.bezierCurveTo(-30, 40, -10, 18, 25, 0); // Left bend to bottom tip Done
-heartShape.bezierCurveTo(60, 18, 80, 40, 80, 65); // Bottom right heart Done
-heartShape.bezierCurveTo(80, 65, 80, 95, 50, 95); // Right curve Done
-heartShape.bezierCurveTo(35, 95, 25, 70, 25, 70); // Back to start
-
-const extrudeHeart = {
-    depth: 8,           // height of the extrusion
-    bevelEnabled: true, // add bevels
-    bevelSegments: 2,
-    steps: 2,
-    bevelSize: 1,
-    bevelThickness: 1
-};
-
-const geometry = new THREE.ExtrudeGeometry(heartShape, extrudeHeart);
-const mesh = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({ color: 0x00ff00 }));
-scene.add(mesh);
-*/
 const fixedTimeStep = 1 / 60;
 const maxSubSteps = 3;
 
