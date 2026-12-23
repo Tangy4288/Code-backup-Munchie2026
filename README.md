@@ -3,7 +3,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Aladin&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jolly+Lodger&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
   <title>Dimen</title>
   <style>
     body {
@@ -15,25 +15,116 @@
     }
 
 #textBox {
-  margin-top: 4px;
+  margin-top: 7vh;
+  width: 65vw;
+  height: 30vh;
+  position: fixed;
+  opacity: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:black;
+  border-radius: 14px;
+  border: 5px solid white;
+  z-index: 9999;
+  transition: opacity 0.95s ease-in;
+}  
+
+#backBox {
+  margin-top: 7vh;
   width: 75%;
   height: 25%;
   position: fixed;
   opacity: 0;
-  position: fixed;
   left: 50%;
   transform: translateX(-50%);
   font-size: 78px;
-  font-family: "Aladin", system-ui;
+  font-family: "Jolly Lodger", system-ui;
   font-weight: 400;
   font-style: normal;
   text-shadow: 2px 2px 2px black;
-  color: white;
   background-color:black;
   border-radius: 14px;
-  z-index: 3;
-  transition: opacity 1s ease;
+  z-index: 9998;
+  transition: opacity 0.95s ease-in, background-color 1.6s ease-in;
 }  
+  
+
+#invBox {
+  width: 30vh;
+  height: 30vh;
+  position: fixed;
+  opacity: 1;
+  left: 17vh;
+  top: -35vh;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:rgba(0, 0, 0, 0.559);
+  border: 1vh solid white;
+  border-radius: 200px;
+  z-index: 9999;
+  transition: top 0.85s ease-in-out;
+} 
+
+#invBoxS {
+  width: 20vh;
+  height: 20vh;
+  position: fixed;
+  opacity: 1;
+  left: 17vh;
+  top: -30vh;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:rgba(0, 0, 0, 0.559);
+  border: 1vh solid white;
+  border-radius: 200px;
+  z-index: 9999;
+  transition: top 0.85s ease-in-out;
+} 
+
+#invBoxSS {
+  width: 10vh;
+  height: 10vh;
+  position: fixed;
+  opacity: 1;
+  left: 17vh;
+  top: -30vh;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:rgba(0, 0, 0, 0.559);
+  border: 1vh solid white;
+  border-radius: 200px;
+  z-index: 9999;
+  transition: top 0.85s ease-in-out;
+} 
+
+#invBackBox {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  opacity: 0;
+  background-color:rgb(0, 0, 0);
+  border-radius: 14px;
+  z-index: 9998;
+  transition: opacity 0.85s ease-in-out;
+}  
+
 
 #textBoxOut {
   width: 76%;
@@ -44,7 +135,7 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 78px;
-  font-family: "Aladin", system-ui;
+  font-family: "Jolly Lodger", system-ui;
   font-weight: 400;
   font-style: normal;
   text-shadow: 2px 2px 2px black;
@@ -56,38 +147,77 @@
 }  
 
 #ShopKeeperName {
-  transition: opacity 1s ease;
+  transition: opacity 0.95s ease-in;
 }
 
-#startBtn {
-    z-index: 11;
+#sandboxBtn {
+    
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: Jolly Lodger, system-ui;
+    font-weight: 400;
+    font-style: normal;
+    width: 20vh;
+    height: 8%;
+
+    font-size: 5.5vh;
+    padding: 5px 10px;
+    z-index: 9998;
+    transition: width 0.4s, height 0.4s, font-size 0.4s, left 0.5s;
+}
+
+#sandboxBtn:hover {
+    width: 23vh;
+    height: 9%;
+    font-size: 6.5vh;
 }
 
 
-#gameTitle,
-#controls {
+
+#gameTitle {
   position: fixed;
-  z-index: 10;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: Jolly Lodger, system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  color: white;
+  z-index: 9998;
+  transition: left 0.5s;
 }
   </style>
 </head>
 <body>
 
 
+<div id="backBox" style="width:100%; height: 100%; opacity: 1; margin-top: 0; border-radius: 0">
 
+</div>
 
-<h1 id="gameTitle" style="
-  position: fixed;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 78px;
-  font-family: Aladin, system-ui;
-  font-weight: 400;
-  font-style: normal;
-  text-shadow: 2px 2px 2px black;
-  color: white;
-  z-index: 9998;
-  ">Dimen</h1>
+<div id="textBox">
+
+</div>
+
+<div id="invBox">
+
+</div>
+
+<div id="invBoxS">
+
+</div>
+
+<div id="invBoxSS">
+
+</div>
+
+<div id="invBackBox">
+
+</div>
+<h1 id="gameTitle">Dimen</h1>
 
 <h1 id="ShopKeeperName" style="
   position: fixed;
@@ -95,14 +225,15 @@
   left: 25%;
   transform: translateX(-50%);
   font-size: 35px;
-  font-family: Aladin, system-ui;
+  font-family: Montserrat Alternates, sans-serif;
   font-weight: 400;
   font-style: normal;
+
   text-shadow: 2px 2px 2px black;
   color: white;
-  z-index: 9998;
+  z-index: 9999;
   opacity: 0;
-  ">Samje</h1>
+  ">????</h1>
 
   <br>
 <p id="ShopDialogue1" style="
@@ -111,14 +242,15 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 25px;
-  font-family: Aladin, system-ui;
+  font-family: Montserrat Alternates, sans-serif;
   font-weight: 400;
   font-style: normal;
   text-shadow: 2px 2px 2px black;
   color: white;
-  z-index: 9998;
+  z-index: 9999;
   opacity: 0;
-  ">Welcome to Dimen. I am the shopkeeper. Have this to get you started.</p>
+  transition: opacity 0.95s ease-in;
+  ">My cousin is famous you know. All he does is slip on puddles.</p>
   
   <p id="ShopDialogue2" style="
   position: fixed;
@@ -126,47 +258,38 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 25px;
-  font-family: Aladin, system-ui;
+  font-family: Jolly Lodger, system-ui;
   font-weight: 400;
   font-style: normal;
   text-shadow: 2px 2px 2px black;
   color: white;
-  z-index: 9998;
+  z-index: 9999;
   opacity: 0;
+  transition: opacity 0.95s ease-in;
   ">Have this to get you started.</p>
   
-<button id="startBtn" style="
+<button id="sandboxBtn">Sandbox</button>
+
+<button id="adventureBtn" style="
   position: fixed;
-  top: 50%;
+  top: 40%;
   left: 50%;
   transform: translate(-50%, -50%);
-  font-family: Aladin, system-ui;
+  font-family: Jolly Lodger, system-ui;
   font-weight: 400;
   font-style: normal;
 
   font-size: 24px;
-  padding: 10px 20px;
-  z-index: 9999;
-">Start Game</button>
+  padding: 5px 10px;
+  z-index: 9998;
+  background-color: grey;
+  transition: left 0.5s;
+">Adventure</button>
 
 
 
-
-<div id="textBox"></div>
-<div id="textBoxOut"></div>
   
-<ul id="controls" style="
-  list-style-type: none;
-  position: fixed;
-  font-family: Aladin, system-ui;
-  font-weight: 400;
-  font-style: normal;
-  color: white;
-  font-size: 24px;">
-  <li>X = crouch</li>
-  <li>E = interact</li>
-  <li>WASD = move</li>
-</ul>
+
 <script type="importmap">
   {
     "imports": {
@@ -184,12 +307,12 @@ import * as CANNON from 'cannon-es';
 import { PointerLockControls } from 'three/addons/controls/PointerLockControls.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
-//import { OrderedDitherPass } from 'https://cdn.jsdelivr.net/gh/samwhitford/threejs-ordered-dithering-effect@main/OrderedDitherPass.js';
-import { DotScreenPass } from 'three/addons/postprocessing/DotScreenPass.js';
+import { OrderedDitherPass } from 'https://cdn.jsdelivr.net/gh/samwhitford/threejs-ordered-dithering-effect@main/OrderedDitherPass.js';
+//import { DotScreenPass } from 'three/addons/postprocessing/DotScreenPass.js';
 
-//const orderedDitherEffect = new OrderedDitherPass(8, 2);
+const orderedDitherEffect = new OrderedDitherPass(8, 2);
 
-
+let nightVisionGlasses = false;
 
 let click = false;
 
@@ -285,7 +408,10 @@ const physicsWorld = new CANNON.World({
     gravity: new CANNON.Vec3(0, -9.82, 0),
 });
 
-
+// 1. Configure the Gauss-Seidel Solver
+const solver = new CANNON.GSSolver();
+solver.iterations = 52;     // Higher = more stable stacks/joints, lower FPS (default: 10)
+solver.tolerance = 0.000001;   // Stops iterating early if error drops below threshold (default: 1e-7)
 
 // Physics World
 const frictionMaterial = new CANNON.Material('frictionMaterial');
@@ -312,6 +438,11 @@ const TcontactMaterial = new CANNON.ContactMaterial(
     }
 );
 physicsWorld.addContactMaterial(TcontactMaterial);
+
+const fixedTimeStep = 1 / 60;
+const maxSubSteps = 3;
+
+
 
 // Camera setup
 const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
@@ -374,13 +505,13 @@ renderer.domElement.style.zIndex = '0';
 //renderer.toneMapping = THREE.ReinhardToneMapping;
 //renderer.toneMappingExposure = 1.2;
 //renderer.outputColorSpace = THREE.SRGBColorSpace;
-
+/*
 const dotScreenPass = new DotScreenPass(
   new THREE.Vector2(window.innerWidth / 2, window.innerHeight / 2), // center
   0.5,  // angle in radians
   3.0   // scale (dot size)
 );
-
+*/
 
 
 
@@ -393,9 +524,9 @@ const renderPass = new RenderPass(scene, camera);
 
 composer.addPass(renderPass);
 
-composer.addPass(dotScreenPass);
+//composer.addPass(dotScreenPass);
 
-// composer.addPass(orderedDitherEffect);
+composer.addPass(orderedDitherEffect);
 
 
 
@@ -426,6 +557,13 @@ const Rl1mesh = new THREE.Mesh(Rl1geometry, Rl1material);
 Rl1mesh.position.set(3, 22, 0);
 scene.add(Rl1mesh);
 
+const MoonGeometry = new THREE.SphereGeometry(15, 24, 24);
+const MoonMaterial = new THREE.MeshBasicMaterial({ color: 0xd0d0dd });
+const MoonMesh = new THREE.Mesh(MoonGeometry, MoonMaterial);
+MoonMesh.renderOrder = 0;
+MoonMesh.position.set(0, 40, 0);
+scene.add(MoonMesh);
+
 const roomLight1 = new THREE.SpotLight(0xDDD5C4, 0.7, 30, Math.PI / 6, 0.1, 0);
 
 roomLight1.position.set(3, 22, 0)
@@ -434,8 +572,8 @@ roomLight1.target.position.set(3, 0, 0)
 
 const passiveLightE = new THREE.AmbientLight(0xFFF8E7, 0.25);
 
-const passiveLightG = new THREE.PointLight(0xCCCCCC, 0.45, 35, 1.2);
-
+// default light paramters reference: passiveLightG = new THREE.PointLight(0xcccccc, 0.35, 35, 1.2);
+const passiveLightG = new THREE.PointLight(0xcccccc, 0.35, 35, 1.2);
 passiveLightG.castShadow = true;
 
 scene.add(passiveLightE);
@@ -452,8 +590,9 @@ Geometry.rotateX(-Math.PI / 2);
 
 Geometry.computeVertexNormals();
 
-const material = new THREE.MeshStandardMaterial({ color: 0x9a9a9a });
+const material = new THREE.MeshStandardMaterial({ color: 0x8a8a8a });
 const Street = new THREE.Mesh(Geometry, material);
+Street.renderOrder = 1;
 Street.receiveShadow = true;
 
 scene.add(Street);
@@ -479,9 +618,14 @@ const controls = new PointerLockControls(camera, document.body);
 scene.add(controls.getObject());
 
 document.addEventListener('click', () => {
+  if (gameStarted && !inventory) {
   controls.lock(); // request pointer lock
+  }
   click = true;
 });
+
+
+let sandbox = false;
 
 let TotalFish = 0;
 
@@ -491,7 +635,7 @@ let NoMove = false;
 
 let Skip = false;
 
-let SHY = 1000;
+let SHY = 1;
 const move = { forward: false, backward: false, left: false, right: false };
 let inventory = false;
 let makeCube = false;
@@ -499,40 +643,45 @@ const radialSeg = 20;
 const capSeg = 10;
 const heightSeg = 1;
 //Shop Keeper
-const SHgeometry = new THREE.CapsuleGeometry(0.8, 1.5, radialSeg, capSeg, heightSeg);
-  const SHmaterial = new THREE.MeshStandardMaterial({ color: 0xdddddd });
+const SHgeometry = new THREE.CapsuleGeometry(0.55, 0.56, radialSeg, capSeg, heightSeg);
+  const SHmaterial = new THREE.MeshStandardMaterial({ color: 0x000000 });
   const SHmesh = new THREE.Mesh(SHgeometry, SHmaterial);
   SHmesh.position.set(4.5,SHY,0);
   SHmesh.userData.id = "shopKeeper"
+  SHmesh.renderOrder = 5;
   scene.add(SHmesh);
   characters.push(SHmesh);
 
 
   const SHoutlineMaterial = new THREE.MeshBasicMaterial({
-    color: 0x000000,
+    color: 0xdddddd,
     side: THREE.BackSide,
   });
 
   const SHoutlineMesh = new THREE.Mesh(SHmesh.geometry.clone(), SHoutlineMaterial);
   SHoutlineMesh.scale.multiplyScalar(1.05); // Slightly bigger than original
   SHmesh.add(SHoutlineMesh); // Add as child to sync position/quaternion automatically
+  SHoutlineMesh.renderOrder = 4;
   SHoutlineMesh.userData.id = "shopKeeper"
 
   const SHHgeometry = new THREE.SphereGeometry(0.5, 16, 16);
-  const SHHmaterial = new THREE.MeshStandardMaterial({ color: 0xdddddd });
+  const SHHmaterial = new THREE.MeshStandardMaterial({ color: 0x000000 });
   const SHHmesh = new THREE.Mesh(SHHgeometry, SHHmaterial);
-  SHHmesh.position.set(4.5,SHY+2,0)
+  
+  SHHmesh.position.set(4.5,SHY+1.15,0)
   SHHmesh.userData.id = "shopKeeper"
+  SHHmesh.renderOrder = 5;
   scene.add(SHHmesh);
   characters.push(SHHmesh); // optional if head should be selectable
 
   const SHHoutlineMaterial = new THREE.MeshBasicMaterial({
-    color: 0x000000,
+    color: 0xdddddd,
     side: THREE.BackSide,
   });
 
   const SHHoutlineMesh = new THREE.Mesh(SHHmesh.geometry.clone(), SHHoutlineMaterial);
-  SHHoutlineMesh.scale.multiplyScalar(1.05); // Slightly bigger than original
+  SHHoutlineMesh.scale.multiplyScalar(1.10); // Slightly bigger than original
+  SHHoutlineMesh.renderOrder = 4;
   SHHmesh.add(SHHoutlineMesh); // Add as child to sync position/quaternion automatically
   SHHoutlineMesh.userData.id = "shopKeeper"
 
@@ -554,17 +703,16 @@ document.addEventListener('keydown', (e) => {
             grabbedObject = null;
         }
         
-        if (NPCinteract && selectedNPC) {
-          NPCinteract = false;
+
+        if (!NPCinteract && selectedNPC) {
+          NPCinteract = true;
         }
 
         if (Fishinteract && selectedWaterBody) {
           Fishinteract = false;
         }
           
-        if (!NPCinteract && selectedNPC) {
-          NPCinteract = true;
-        }
+        
 
         if (!Fishinteract && selectedWaterBody) {
           Fishinteract = true;
@@ -572,20 +720,33 @@ document.addEventListener('keydown', (e) => {
         
     }
     
-    if (e.code === 'KeyC' && FishHeld) {
-        item = "fish";
-    } 
+    
     if (e.code === 'KeyF') {
-        item = "fishingRod";
+         nightVisionGlasses = true;
     } 
-    if (e.code === 'KeyR') {
-        item = "none";
+    if (e.code === 'KeyR' && !inventory) {
+      inventory = true;
+      controls.unlock();
+      clock.stop();
+      document.getElementById("invBox").style.top = 3 + "vh";
+      document.getElementById("invBoxS").style.top = 34.5 + "vh";
+      document.getElementById("invBoxSS").style.top = 56 + "vh";
+      document.getElementById("invBackBox").style.opacity = 0.5;
+    } else if (e.code === 'KeyR' && inventory) {
+      inventory = false;
+      controls.lock();
+      clock.start();
+      document.getElementById("invBox").style.top = -35 + "vh";
+      document.getElementById("invBoxS").style.top = -35 + "vh";
+      document.getElementById("invBoxSS").style.top = -35 + "vh";
+      document.getElementById("invBackBox").style.opacity = 0;
     }
     if (e.code === 'KeyW') move.forward = true;
     if (e.code === 'KeyS') move.backward = true;
     if (e.code === 'KeyA') move.left = true;
     if (e.code === 'KeyD') move.right = true;
     //if (e.code === 'KeyC') makeCube = true;
+    
     if (e.code === 'KeyX' && !crouch) {
       crouch = true;
     } else if (e.code === 'KeyX' && crouch) {
@@ -602,15 +763,34 @@ document.addEventListener('keyup', (e) => {
     if (e.code === 'KeyS') move.backward = false;
     if (e.code === 'KeyA') move.left = false;
     if (e.code === 'KeyD') move.right = false;
-    //if (e.code === 'KeyC') makeCube = false;
+    if (sandbox) {
+    if (e.code === 'KeyC') makeCube = true;
+    }
     if (e.code === 'Escape') Escape = false;
 });
+
+
+/*
 document.getElementById('startBtn').addEventListener('click', () => {
   gameStarted = true;
-  document.getElementById('startBtn').style.display = 'none';
+  sandbox = true;
+  document.getElementById('sandboxBtn').style.display = 'none';
+  document.getElementById('adventureBtn').style.display = 'none';
   document.getElementById('gameTitle').style.display = 'none';
   document.getElementById('controls').style.display = 'none';
   controls.lock();
+});
+*/ 
+
+document.getElementById('sandboxBtn').addEventListener('click', () => {
+  sandbox = true;
+  gameStarted = true;
+  controls.lock();
+  document.getElementById('sandboxBtn').style.left = -20 + "vw";
+  document.getElementById('adventureBtn').style.left = -20 + "vw";
+  document.getElementById('gameTitle').style.left = -20 + "vw";
+  document.getElementById('backBox').style.opacity = 0.08;
+  document.getElementById('backBox').style.backgroundColor = "rgb(51, 97, 170)";
 });
 
 const outlineMaterial = new THREE.MeshBasicMaterial({
@@ -631,6 +811,7 @@ function createCubeOutlineMesh(originalMesh, scale=1.05) {
     side: THREE.BackSide,
   });
   const outlineMesh = new THREE.Mesh(originalMesh.geometry.clone(), outlineMaterial);
+  outlineMesh.renderOrder = 3;
   outlineMesh.scale.multiplyScalar(1.05); // Slightly bigger than original
   originalMesh.add(outlineMesh); // Add as child to sync position/quaternion automatically
 }
@@ -654,6 +835,7 @@ function createCube(x, y, z) {
   const mesh = new THREE.Mesh(geometry, material);
   mesh.castShadow = true;
   mesh.receiveShadow = true;
+  mesh.renderOrder = 2;
   scene.add(mesh);
   cubes.push(mesh);
   
@@ -662,7 +844,7 @@ function createCube(x, y, z) {
   
   
   const body = new CANNON.Body({ 
-    mass: 500,
+    mass: 50,
     material: frictionMaterial,
     collisionFilterGroup: 2, collisionFilterMask: 3 | 2 | 1
   });
@@ -812,56 +994,9 @@ function createWaterBody(x,z) {
 }
 
 
-function createBuildBase(x, y, z, Lwall = false, Rwall = false, Bwall = false, counter = false) {
-
-createWall(x, 0, -1*z, 0.5, 15, 0.5,0,0,0, 0x666666); // Closest leg
-
-createWall(x, 0, z, 0.5, 15, 0.5,0,0,0, 0x666666); // Right Leg
-
-createWall(-1*x, 0, z, 0.5, 15, 0.5,0,0,0, 0x666666); // Further right leg
-
-createWall(-1*x, 0, -1*z, 0.5, 15, 0.5,0,0,0, 0x666666); // Farthest left leg
-
-if (Bwall) {
-    createWall(-1*x-0.5, 7, -1*z+z, 0.5, 1.5, 2*z+1.5);
-    
-    createWall(-1*x-0.5, 5, -1*z+z, 0.5, 1.5, 2*z+1.5);
-    
-    createWall(-1*x-0.5, 3, -1*z+z, 0.5, 1.5, 2*z+1.5);
-    
-    createWall(-1*x-0.5, 1, -1*z+z, 0.5, 1.5, 2*z+1.5);
-}
-
-if (Rwall) {
-    createWall(-1*x+x, 7, -1*z-0.5, 2*x+1.5, 1.5, 0.5);
-    
-    createWall(-1*x+x, 5, -1*z-0.5, 2*x+1.5, 1.5, 0.5);
-    
-    createWall(-1*x+x, 3, -1*z-0.5, 2*x+1.5, 1.5, 0.5);
-    
-    createWall(-1*x+x, 1, -1*z-0.5, 2*x+1.5, 1.5, 0.5);
-}
-
-if (Lwall) {
-    createWall(-1*x+x, 7, -1*z+2*z+0.5, 2*x+1.5, 1.5, 0.5);
-    
-    createWall(-1*x+x, 5, -1*z+2*z+0.5, 2*x+1.5, 1.5, 0.5);
-    
-    createWall(-1*x+x, 3, -1*z+2*z+0.5, 2*x+1.5, 1.5, 0.5);
-    
-    createWall(-1*x+x, 1, -1*z+2*z+0.5, 2*x+1.5, 1.5, 0.5);
-}
 
 
-if (counter) {
-    createWall(-1*x+2*x, 0.65, -1*z+z, 1, 1.5, 2*z+1.5, 0,0,-14);
-}
-
-}
-
-//createBuildBase(7,0,10, true, true, true, true);
-
-createWaterBody(20, 10)
+//createWaterBody(20, 10)
 
 createCube(3, 20, 0);
 createCube(3, 25, 0);
@@ -875,8 +1010,7 @@ createCube(3, 25, 0);
 //createCube(6, 20, 0);
 //createCube(6, 25, 0);
 
-const fixedTimeStep = 1 / 60;
-const maxSubSteps = 3;
+
 
 
 const moveDirection = new THREE.Vector3();
@@ -891,15 +1025,28 @@ function animate() {
   if (!gameStarted) {
       return;
     }
-    
+    velocity.set(0, 0, 0);
+    const delta = clock.getDelta();
+    physicsWorld.step(fixedTimeStep, delta, maxSubSteps);
   let buttonActivated = false;
   
-  velocity.set(0, 0, 0);
-  const delta = clock.getDelta();
-  physicsWorld.step(fixedTimeStep, delta, maxSubSteps);
+  if (nightVisionGlasses) {
+    passiveLightG.intensity = THREE.MathUtils.damp(
+    passiveLightG.intensity,
+    1.2,
+    1.5,
+    delta
+  );
+    passiveLightG.distance = THREE.MathUtils.damp(
+    passiveLightG.distance,
+    25,
+    1.5,
+    delta
+  );
+  }
 
   passiveLightG.position.set(playerBody.position.x, playerBody.position.y+1.6, playerBody.position.z);
-  
+  MoonMesh.position.set(playerBody.position.x, playerBody.position.y+50, playerBody.position.z);
   checkGrounded();
   
   const elapsedTime = clock.getElapsedTime();
@@ -918,7 +1065,7 @@ function animate() {
   // Movement logic
   RodIdle = Math.sin(elapsedTime*1)*0.05;
   SHmesh.position.set(4.5,SHY,0)
-SHHmesh.position.set(4.5,SHY+2,0)
+SHHmesh.position.set(4.5,SHY+1.3,0)
   camera.getWorldDirection(moveDirection);
 
   // Flatten vertical look direction for movement
@@ -945,7 +1092,7 @@ SHHmesh.position.set(4.5,SHY+2,0)
   
   let IdleCameraOffsetY;
   
-  if (!NoMove) {
+  if (!inventory) {
   if (move.forward) {
     inputVelocity.x += moveDirection.x * speed;
     inputVelocity.z += moveDirection.z * speed;
@@ -1073,7 +1220,7 @@ if (selectedWaterBody && Fishinteract && item === "fishingRod") {
 
   if (selectedNPC && NPCinteract) {
 
-    if (NPC[0].object.userData.id === "shopKeeper") {
+    if (NPC[0].object.userData.id == "shopKeeper") {
         ShopDialogue1 = true;
         
       } 
@@ -1083,16 +1230,14 @@ if (selectedWaterBody && Fishinteract && item === "fishingRod") {
       NPCinteract = false;
   }
    if (ShopDialogue1) {
-    document.getElementById('textBox').style.opacity = '1';
-    document.getElementById('textBoxOut').style.opacity = '1';
+    document.getElementById('textBox').style.opacity = '0.75';
+    
     document.getElementById('ShopKeeperName').style.opacity = '1';
     document.getElementById('ShopDialogue1').style.opacity = '1';
-    item = "fishingRod";
-    NoItems = false;
+    
    }
    if (!ShopDialogue1) {
     document.getElementById('textBox').style.opacity = '0';
-    document.getElementById('textBoxOut').style.opacity = '0';
     document.getElementById('ShopKeeperName').style.opacity = '0';
     document.getElementById('ShopDialogue1').style.opacity = '0';
    }
