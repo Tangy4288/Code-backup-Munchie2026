@@ -15,11 +15,10 @@
     }
 
 #textBox {
-  margin-top: 7vh;
   width: 65vw;
   height: 30vh;
   position: fixed;
-  opacity: 0;
+  opacity: 1;
   left: 50%;
   transform: translateX(-50%);
   font-size: 78px;
@@ -30,8 +29,9 @@
   background-color:black;
   border-radius: 14px;
   border: 5px solid white;
-  z-index: 9999;
-  transition: opacity 0.95s ease-in;
+  z-index: 9998;
+  bottom: -50vh;
+  transition: bottom 0.95s ease-in-out;
 }  
 
 #backBox {
@@ -39,7 +39,7 @@
   width: 75%;
   height: 25%;
   position: fixed;
-  opacity: 0;
+  opacity: 0.28;
   left: 50%;
   transform: translateX(-50%);
   font-size: 78px;
@@ -47,10 +47,9 @@
   font-weight: 400;
   font-style: normal;
   text-shadow: 2px 2px 2px black;
-  background-color:black;
+  background-color:rgb(51, 97, 170);
   border-radius: 14px;
-  z-index: 9998;
-  transition: opacity 0.95s ease-in, background-color 1.6s ease-in;
+  z-index: 9999;
 }  
   
 
@@ -70,7 +69,7 @@
   background-color:rgba(0, 0, 0, 0.559);
   border: 1vh solid white;
   border-radius: 200px;
-  z-index: 9999;
+  z-index: 9998;
   transition: top 0.85s ease-in-out;
 } 
 
@@ -90,9 +89,84 @@
   background-color:rgba(0, 0, 0, 0.559);
   border: 1vh solid white;
   border-radius: 200px;
-  z-index: 9999;
+  z-index: 9998;
   transition: top 0.85s ease-in-out;
 } 
+
+#invBox1 {
+  width: 10vh;
+  height: 10vh;
+  position: fixed;
+  opacity: 1;
+  left: 76vh;
+  top: -30vh;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:rgba(0, 0, 0, 0.559);
+  border: 1vh solid white;
+  border-radius: 200px;
+  z-index: 9998;
+  transition: top 0.85s ease-in-out, width 0.25s ease-out, height 0.25s ease-out;
+} 
+
+#invBox2 {
+  width: 10vh;
+  height: 10vh;
+  position: fixed;
+  opacity: 1;
+  left: 89vh;
+  top: -30vh;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:rgba(0, 0, 0, 0.559);
+  border: 1vh solid white;
+  border-radius: 200px;
+  z-index: 9998;
+  transition: top 0.85s ease-in-out, width 0.25s ease-out, height 0.25s ease-out;
+} 
+
+#invBox3 {
+  width: 10vh;
+  height: 10vh;
+  position: fixed;
+  opacity: 1;
+  left: 102vh;
+  top: -30vh;
+  transform: translateX(-50%);
+  font-size: 78px;
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 2px 2px 2px black;
+  background-color:rgba(0, 0, 0, 0.559);
+  border: 1vh solid white;
+  border-radius: 200px;
+  z-index: 9998;
+  transition: top 0.85s ease-in-out, width 0.25s ease-out, height 0.25s ease-out;
+} 
+
+#invBox1:hover {
+  width: 12vh;
+  height: 12vh;
+}
+
+#invBox2:hover {
+  width: 12vh;
+  height: 12vh;
+}
+
+#invBox3:hover {
+  width: 12vh;
+  height: 12vh;
+}
 
 #invBoxSS {
   width: 10vh;
@@ -110,7 +184,7 @@
   background-color:rgba(0, 0, 0, 0.559);
   border: 1vh solid white;
   border-radius: 200px;
-  z-index: 9999;
+  z-index: 9998;
   transition: top 0.85s ease-in-out;
 } 
 
@@ -121,7 +195,7 @@
   opacity: 0;
   background-color:rgb(0, 0, 0);
   border-radius: 14px;
-  z-index: 9998;
+  z-index: 9997;
   transition: opacity 0.85s ease-in-out;
 }  
 
@@ -147,7 +221,7 @@
 }  
 
 #ShopKeeperName {
-  transition: opacity 0.95s ease-in;
+  transition: bottom 1.05s ease-in-out;
 }
 
 #sandboxBtn {
@@ -194,7 +268,7 @@
 <body>
 
 
-<div id="backBox" style="width:100%; height: 100%; opacity: 1; margin-top: 0; border-radius: 0">
+<div id="backBox" style="width:100%; pointer-events: none; height: 100%; margin-top: 0; border-radius: 0">
 
 </div>
 
@@ -211,6 +285,18 @@
 </div>
 
 <div id="invBoxSS">
+
+</div>
+
+<div id="invBox1">
+
+</div>
+
+<div id="invBox2">
+
+</div>
+
+<div id="invBox3">
 
 </div>
 
@@ -231,8 +317,10 @@
 
   text-shadow: 2px 2px 2px black;
   color: white;
-  z-index: 9999;
-  opacity: 0;
+  z-index: 9998;
+  opacity: 1;
+  bottom: -50vh;
+  transition: bottom 1.05s ease-in-out;
   ">????</h1>
 
   <br>
@@ -247,9 +335,10 @@
   font-style: normal;
   text-shadow: 2px 2px 2px black;
   color: white;
-  z-index: 9999;
-  opacity: 0;
-  transition: opacity 0.95s ease-in;
+  z-index: 9998;
+  opacity: 1;
+  bottom: -50vh;
+  transition: bottom 1.05s ease-in-out;
   ">My cousin is famous you know. All he does is slip on puddles.</p>
   
   <p id="ShopDialogue2" style="
@@ -263,9 +352,9 @@
   font-style: normal;
   text-shadow: 2px 2px 2px black;
   color: white;
-  z-index: 9999;
+  z-index: 9998;
   opacity: 0;
-  transition: opacity 0.95s ease-in;
+  transition: bottom 0.95s ease-in;
   ">Have this to get you started.</p>
   
 <button id="sandboxBtn">Sandbox</button>
@@ -315,6 +404,9 @@ const orderedDitherEffect = new OrderedDitherPass(8, 2);
 let nightVisionGlasses = false;
 
 let click = false;
+
+let timeScale = 1.0;
+let targetTimeScale = 0.0; 
 
 // Scene setup
 const scene = new THREE.Scene();
@@ -408,10 +500,10 @@ const physicsWorld = new CANNON.World({
     gravity: new CANNON.Vec3(0, -9.82, 0),
 });
 
-// 1. Configure the Gauss-Seidel Solver
+// Gauss-Seidel Solver (Lowkey forgot how to use CANNON's built in solver )
 const solver = new CANNON.GSSolver();
 solver.iterations = 52;     // Higher = more stable stacks/joints, lower FPS (default: 10)
-solver.tolerance = 0.000001;   // Stops iterating early if error drops below threshold (default: 1e-7)
+solver.tolerance = 0.0000001;   // Stops iterating early if error drops below threshold (default: 1e-7)
 
 // Physics World
 const frictionMaterial = new CANNON.Material('frictionMaterial');
@@ -558,23 +650,27 @@ Rl1mesh.position.set(3, 22, 0);
 scene.add(Rl1mesh);
 
 const MoonGeometry = new THREE.SphereGeometry(15, 24, 24);
-const MoonMaterial = new THREE.MeshBasicMaterial({ color: 0xd0d0dd });
+const MoonMaterial = new THREE.MeshBasicMaterial({ color: 0xd0d0d0 });
+
 const MoonMesh = new THREE.Mesh(MoonGeometry, MoonMaterial);
-MoonMesh.renderOrder = 0;
+MoonMesh.renderOrder = 5;
 MoonMesh.position.set(0, 40, 0);
+MoonMesh.material.depthTest = false;
 scene.add(MoonMesh);
 
-const roomLight1 = new THREE.SpotLight(0xDDD5C4, 0.7, 30, Math.PI / 6, 0.1, 0);
+const roomLight1 = new THREE.SpotLight(0xEEE5D4, 1, 0, Math.PI , 1, 0);
 
-roomLight1.position.set(3, 22, 0)
+roomLight1.position.set(280, 2005, 0)
 
 roomLight1.target.position.set(3, 0, 0)
 
-const passiveLightE = new THREE.AmbientLight(0xFFF8E7, 0.25);
+const passiveLightE = new THREE.AmbientLight(0xFFF8E7, 0.10);
 
 // default light paramters reference: passiveLightG = new THREE.PointLight(0xcccccc, 0.35, 35, 1.2);
-const passiveLightG = new THREE.PointLight(0xcccccc, 0.35, 35, 1.2);
+const passiveLightG = new THREE.PointLight(0xcccccc, 0.65, 35, 1.2);
 passiveLightG.castShadow = true;
+
+roomLight1.castShadow = true;
 
 scene.add(passiveLightE);
 scene.add(passiveLightG);
@@ -602,8 +698,10 @@ scene.add(Street);
 const StreetBody = new CANNON.Body({
     type: CANNON.Body.STATIC, collisionFilterGroup: 1, collisionFilterMask: 2 | 1
 });
+StreetBody.position.set(0,-30,0);
 StreetBody.addShape(new CANNON.Plane());
 StreetBody.quaternion.setFromEuler(-Math.PI / 2, 0, 0);
+Street.position.copy(StreetBody.position);
 physicsWorld.addBody(StreetBody);
 
 // Window Resize
@@ -659,7 +757,7 @@ const SHgeometry = new THREE.CapsuleGeometry(0.55, 0.56, radialSeg, capSeg, heig
   });
 
   const SHoutlineMesh = new THREE.Mesh(SHmesh.geometry.clone(), SHoutlineMaterial);
-  SHoutlineMesh.scale.multiplyScalar(1.05); // Slightly bigger than original
+  SHoutlineMesh.scale.multiplyScalar(1.08); // Slightly bigger than original
   SHmesh.add(SHoutlineMesh); // Add as child to sync position/quaternion automatically
   SHoutlineMesh.renderOrder = 4;
   SHoutlineMesh.userData.id = "shopKeeper"
@@ -727,18 +825,22 @@ document.addEventListener('keydown', (e) => {
     if (e.code === 'KeyR' && !inventory) {
       inventory = true;
       controls.unlock();
-      clock.stop();
       document.getElementById("invBox").style.top = 3 + "vh";
       document.getElementById("invBoxS").style.top = 34.5 + "vh";
       document.getElementById("invBoxSS").style.top = 56 + "vh";
+      document.getElementById("invBox1").style.top = 24 + "vh";
+      document.getElementById("invBox2").style.top = 24 + "vh";
+      document.getElementById("invBox3").style.top = 24 + "vh";
       document.getElementById("invBackBox").style.opacity = 0.5;
     } else if (e.code === 'KeyR' && inventory) {
       inventory = false;
       controls.lock();
-      clock.start();
       document.getElementById("invBox").style.top = -35 + "vh";
       document.getElementById("invBoxS").style.top = -35 + "vh";
       document.getElementById("invBoxSS").style.top = -35 + "vh";
+      document.getElementById("invBox1").style.top = -35 + "vh";
+      document.getElementById("invBox2").style.top = -35 + "vh";
+      document.getElementById("invBox3").style.top = -35 + "vh";
       document.getElementById("invBackBox").style.opacity = 0;
     }
     if (e.code === 'KeyW') move.forward = true;
@@ -789,7 +891,7 @@ document.getElementById('sandboxBtn').addEventListener('click', () => {
   document.getElementById('sandboxBtn').style.left = -20 + "vw";
   document.getElementById('adventureBtn').style.left = -20 + "vw";
   document.getElementById('gameTitle').style.left = -20 + "vw";
-  document.getElementById('backBox').style.opacity = 0.08;
+  document.getElementById('backBox').style.opacity = 0.28;
   document.getElementById('backBox').style.backgroundColor = "rgb(51, 97, 170)";
 });
 
@@ -818,20 +920,20 @@ function createCubeOutlineMesh(originalMesh, scale=1.05) {
 
 function createWallOutlineMesh(originalMesh) {
   const outlineMaterial = new THREE.MeshBasicMaterial({
-    color: 0x000000,
+    color: 0xffffff,
     side: THREE.BackSide,
   });
   const outlineMesh = new THREE.Mesh(originalMesh.geometry.clone(), outlineMaterial);
   outlineMesh.castShadow = false;
   outlineMesh.receiveShadow = false;
-  outlineMesh.scale.multiplyScalar(1.035); // Slightly bigger than original
+  outlineMesh.scale.multiplyScalar(1.008); // Slightly bigger than original
   originalMesh.add(outlineMesh); // Add as child to sync position/quaternion automatically
 }
 
 function createCube(x, y, z) {
   const size = 1;
   const geometry = new THREE.BoxGeometry(size, size, size);
-  const material = new THREE.MeshStandardMaterial({ color: 0xdddddd });
+  const material = new THREE.MeshStandardMaterial({ color: 0xCCCCCC });
   const mesh = new THREE.Mesh(geometry, material);
   mesh.castShadow = true;
   mesh.receiveShadow = true;
@@ -854,19 +956,21 @@ function createCube(x, y, z) {
   cubeBodies.push(body);
 }
   
-function createWall(x, y, z, width = 6, height = 6, depth = 2, rotationx = 0, rotationy = 0, rotationz = 0, color = 0x888888, collisionFilterGroup = 1) {
+function createWall(outline = false, x, y, z, width = 6, height = 6, depth = 2, rotationx = 0, rotationy = 0, rotationz = 0, color = 0x888888, collisionFilterGroup = 1) {
   // Three.js mesh
   const geometry = new THREE.BoxGeometry(width, height, depth);
-  const material = new THREE.MeshBasicMaterial({ color: color });
+  const material = new THREE.MeshStandardMaterial({ color: color });
   const mesh = new THREE.Mesh(geometry, material);
   mesh.position.set(x, y, z);
   mesh.rotation.y = THREE.MathUtils.degToRad(rotationy);
   mesh.rotation.x = THREE.MathUtils.degToRad(rotationx);
   mesh.rotation.z = THREE.MathUtils.degToRad(rotationz);
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
   scene.add(mesh);
-  
+  if (outline) {
   createWallOutlineMesh(mesh);
-  
+  }
 
   
   // Cannon.js body
@@ -998,19 +1102,32 @@ function createWaterBody(x,z) {
 
 //createWaterBody(20, 10)
 
+//createWall(true, 46,45,46,20,90,20,0,0,0,0x000000,1)
+
+createWall(true, 46,45,26,4,90,0.5,0,0,0,0x000000,1) // left doorway panel
+
+createWall(true, 40,45,26,4,90,0.5,0,0,0,0x000000,1) // right doorway panel
+
+createWall(false, 43,47.5,26,6,85,0.56,0,0,0,0x000000,1) // gap cover (middle panel)
+
+createWall(true, 43,47.5,26,6,85,0.49,0,0,0,0x000000,1) // gap cover fix (middle panel)
+
+createWall(false, 38.25,45,31,0.55,90,10,0,0,0,0x000000,1) // right face from doorway gap cover
+
+createWall(false, 47.75,45,31,0.55,90,10,0,0,0,0x000000,1) // left face from doorway gap cover
+
+createWall(true, 43,45,36,9.95,90,0.5,0,0,0,0x000000,1) // back face 
+
+createWall(false, 0,0,-170,400,0.5,400,0,0,0,0x8a8a8a,1) // plane from spawn to obelisk
+
+createWall(false, 0,0,170,400,0.5,270,0,0,0,0x8a8a8a,1) // plane from obelisk to past obelisk
+
+createWall(false, -170,0,0,420,0.5,400,0,0,0,0x8a8a8a,1) // plane from obelisk to right past obelisk
+
+createWall(false, 246,0,0,400,0.5,400,0,0,0,0x8a8a8a,1) // plane from obelisk to left past obelisk
+
 createCube(3, 20, 0);
 createCube(3, 25, 0);
-
-//createCube(4, 20, 0);
-//createCube(4, 25, 0);
-
-//createCube(5, 20, 0);
-//createCube(5, 25, 0);
-
-//createCube(6, 20, 0);
-//createCube(6, 25, 0);
-
-
 
 
 const moveDirection = new THREE.Vector3();
@@ -1027,7 +1144,17 @@ function animate() {
     }
     velocity.set(0, 0, 0);
     const delta = clock.getDelta();
-    physicsWorld.step(fixedTimeStep, delta, maxSubSteps);
+
+    if (inventory) {
+    timeScale = THREE.MathUtils.lerp(timeScale, targetTimeScale, delta * 2.0);
+    } else {
+      
+    timeScale = THREE.MathUtils.lerp(timeScale, 1, delta * 2.0);
+    }
+    // Apply the scaled time to your updates
+    const scaledDelta = delta * timeScale;
+
+    physicsWorld.step(fixedTimeStep, scaledDelta, maxSubSteps);
   let buttonActivated = false;
   
   if (nightVisionGlasses) {
@@ -1230,16 +1357,16 @@ if (selectedWaterBody && Fishinteract && item === "fishingRod") {
       NPCinteract = false;
   }
    if (ShopDialogue1) {
-    document.getElementById('textBox').style.opacity = '0.75';
+    document.getElementById('textBox').style.bottom = 65 + "vh";
     
-    document.getElementById('ShopKeeperName').style.opacity = '1';
-    document.getElementById('ShopDialogue1').style.opacity = '1';
+    document.getElementById('ShopKeeperName').style.bottom = 85 + "vh";
+    document.getElementById('ShopDialogue1').style.bottom = 65 + "vh";
     
    }
    if (!ShopDialogue1) {
-    document.getElementById('textBox').style.opacity = '0';
-    document.getElementById('ShopKeeperName').style.opacity = '0';
-    document.getElementById('ShopDialogue1').style.opacity = '0';
+    document.getElementById('textBox').style.bottom = -50 + "vh";
+    document.getElementById('ShopKeeperName').style.bottom = -50 + "vh";
+    document.getElementById('ShopDialogue1').style.bottom = -50 + "vh";
    }
 
 
